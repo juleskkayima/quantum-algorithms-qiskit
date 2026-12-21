@@ -4,7 +4,7 @@
 
 An educational and research-portfolio repository implementing four foundational quantum algorithms in Python using Qiskit 2.x and Qiskit Aer.
 
-**Author:** Jules Kiayima  
+**Author:** Jules Kitenge Kiayima  
 **Research interests:** Quantum algorithms, quantum computation, quantum machine learning foundations.
 
 ## Project scope
