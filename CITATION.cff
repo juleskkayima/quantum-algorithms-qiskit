@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this educational software if you use it."
+title: "Quantum Algorithms with Qiskit"
+authors:
+  - family-names: Kiayima
+    given-names: Jules
+version: 1.0.0
+date-released: 2026-12-18
+type: software
